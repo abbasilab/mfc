@@ -1,0 +1,3 @@
+# R 4.3.3. Mixed models of the eye-speed, firing-rate and field-size analysis (stage 4).
+lme4 1.1.35.5
+lmerTest 3.1.3

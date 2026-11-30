@@ -1,0 +1,16 @@
+# Data and output locations. For each entry, the environment variable named in `env` wins when set;
+# otherwise `default` is used, relative to the repository root.
+roots:
+  functional_cache:   {env: MFC_FUNCTIONAL_CACHE,  default: data/functional}    # stage 1: behaviour and trace caches
+  units:              {env: MFC_UNITS,             default: data/units}         # stage 1: active-unit lists
+  movie_content:      {env: MFC_MOVIE_CONTENT,     default: data/movie_content} # stage 1: movie-content features
+  em_tables:          {env: MFC_EM_TABLES,         default: data/em}            # stage 1: EM tables (materialization 1718)
+  states:             {env: MFC_STATES,            default: data/states}        # stage 2: matched blocks and checks
+  graphs:             {env: MFC_GRAPHS,            default: data/graphs}        # stage 3: windows, edge sets, weights
+  tables:             {env: MFC_TABLES,            default: results/tables}     # stages 4 to 7: statistics tables
+  predictions:        {env: MFC_PREDICTIONS,       default: data/predictions}   # stage 7: model predictions
+  figures:            {env: MFC_FIGURES,           default: results/figures}    # stage 8: figures and tables
+database:
+  functional_host:    {env: MFC_DJ_HOST,           default: 127.0.0.1}         # credentials: DJ_USER and DJ_PASS
+gpu:
+  cupc_library:       {env: MFC_CUPC_LIB,          default: ""}                # path to the compiled cuPC kernel

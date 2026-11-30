@@ -1,0 +1,25 @@
+# Pinned from the analysis environment used for the paper (Python 3.10.13).
+# torch/torchvision are needed only for the optional movie-content features (ResNet-18);
+# install the build that matches your CUDA version. R packages: see r_packages.txt.
+name: mfc
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10.13
+  - pip
+  - pip:
+      - caveclient==7.8.0
+      - cits==1.3
+      - datajoint==0.14.3
+      - matplotlib==3.10.1
+      - networkx==3.4.2
+      - numba==0.61.2
+      - numpy==1.26.4
+      - pandas==2.2.3
+      - pillow==11.1.0
+      - scikit-learn==1.6.1
+      - scipy==1.15.3
+      - statsmodels==0.14.4
+      - tigramite==5.2.10.1
+      - torch==2.9.1
+      - torchvision==0.24.1
